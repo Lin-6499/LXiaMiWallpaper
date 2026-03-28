@@ -1,0 +1,1 @@
+{"version":3,"file":"search.js","sources":["../../HBuilderX/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvc2VhcmNoL3NlYXJjaC9zZWFyY2gudnVl"],"sourcesContent":["import MiniProgramPage from 'X:/uniapp_project/wallpaper-demo/pages/search/search/search.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

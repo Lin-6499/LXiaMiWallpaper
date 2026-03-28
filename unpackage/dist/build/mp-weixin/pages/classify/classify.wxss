@@ -1,0 +1,1 @@
+.classLayout .classitem{padding:30rpx;display:grid;gap:15rpx;grid-template-columns:repeat(3,1fr)}

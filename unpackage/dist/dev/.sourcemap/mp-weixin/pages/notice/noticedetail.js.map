@@ -1,0 +1,1 @@
+{"version":3,"file":"noticedetail.js","sources":["../../HBuilderX/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvbm90aWNlL25vdGljZWRldGFpbC52dWU"],"sourcesContent":["import MiniProgramPage from 'X:/uniapp_project/wallpaper-demo/pages/notice/noticedetail.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AACA,GAAG,WAAW,eAAe;"}

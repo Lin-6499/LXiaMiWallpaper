@@ -1,0 +1,1 @@
+<view class="classLayout pageBackground"><custom-nav-bar wx:if="{{a}}" u-i="6e196b88-0" bind:__l="__l" u-p="{{a}}"></custom-nav-bar><view class="classitem"><theme-item wx:for="{{b}}" wx:for-item="item" wx:key="a" u-i="{{item.b}}" bind:__l="__l" u-p="{{item.c}}"></theme-item></view></view>

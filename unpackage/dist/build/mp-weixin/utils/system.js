@@ -1,0 +1,1 @@
+"use strict";const t=require("../common/vendor.js"),e=()=>t.index.getSystemInfoSync().statusBarHeight||0,n=()=>{if(t.index.getMenuButtonBoundingClientRect){let{top:n,height:i}=t.index.getMenuButtonBoundingClientRect();return 2*(n-e())+i}return 40};exports.getStatusBarHeight=e,exports.getTitleBarHeight=n,exports.navBarHeight=()=>e()+n();
